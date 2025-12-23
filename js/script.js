@@ -103,35 +103,32 @@ const toSecondPage = document.getElementById("toSecondPage");
 
 if (toSecondPage) {
   toSecondPage.addEventListener("click", () => {
-    window.location.href = "page2.html?playMusic=true";
+    localStorage.setItem("allowMusic", "yes");
+    window.location.href = "page2.html";
   });
 }
 
-/* =========================
-   MUSIC AUTO PLAY + FADE IN
-========================= */
-
 const song = document.getElementById("loveSong");
+const allowMusic = localStorage.getItem("allowMusic");
 
-if (song) {
-  const params = new URLSearchParams(window.location.search);
-  const shouldPlay = params.get("playMusic");
+if (song && allowMusic === "yes") {
+  song.volume = 0;
+  song.play().catch(() => {});
 
-  if (shouldPlay === "true") {
-    song.volume = 0;
-    song.play().catch(() => {});
+  let vol = 0;
+  const fadeIn = setInterval(() => {
+    if (vol < 0.8) {
+      vol += 0.02;
+      song.volume = vol;
+    } else {
+      clearInterval(fadeIn);
+    }
+  }, 150);
 
-    let vol = 0;
-    const fadeIn = setInterval(() => {
-      if (vol < 0.8) {
-        vol += 0.02;
-        song.volume = vol;
-      } else {
-        clearInterval(fadeIn);
-      }
-    }, 200);
-  }
+  // optional: hapus izin setelah play
+  localStorage.removeItem("allowMusic");
 }
+
 
 const waBtn = document.getElementById("waButton");
 

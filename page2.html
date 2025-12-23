@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="i love u">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Made With Love</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pinklove: '#FFB9EC',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-pinklove text-gray-700 overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="w-full bg-white py-4 shadow-md fixed top-0 z-50">
+    <a href="index.html">
+    <h1 class="text-center text-xl font-semibold text-pink-500 tracking-wide">
+      MadeWithLove.
+    </h1>
+    </a>    
+  </nav>
+  <audio id="loveSong">
+  <source src="assets/firasat.mp3" type="audio/mpeg">
+</audio>
+
+  <main class="pt-24 space-y-24">
+
+    <!-- SURAT AJAKAN BALIKAN -->
+    <section class="max-w-3xl mx-auto px-6
+                    opacity-0 translate-y-10 transition-all duration-700 reveal-bottom">
+      <div class="bg-white rounded-2xl shadow-lg p-8">
+        <h2 class="text-2xl font-bold text-pink-500 text-center mb-6">
+          Surat Rujukan
+        </h2>
+        <p class="leading-relaxed text-center">
+          Aku nulis ini bukan karena aku merasa paling benar,  
+          tapi karena aku masih ngerasa kamu adalah rumah yang sama.  
+          Aku sadar, perihal masalah kemarin harus diperbaiki,  
+          dan aku percaya kita bisa lebih saling mengerti kalau dikasih kesempatan sekali lagi atau bahkan mau diulang berkali-kali pun aku bakal tetap mau dan selalu pilih kamu.
+          <br><br>
+          Dari lubuk hati yang paling dalam, aku benar-benar minta maaf. Maaf atas diri aku yang masih belum cukup untuk mengerti kamu, maaf atas segala perlakuan aku ke kamu, maaf atas segala kekurangan aku, dan maaf atas masalah kemarin.
+          <br><br>
+          Semoga dari apa yang telah kita lalui, entah itu suka maupun duka, semoga itu akan semakin menguatkan hubungan kita, dan aku harap kita terus bersama.
+          <br><br>
+          Ini bukan omong kosong, tapi niat aku buat belajar bareng lagi,
+          tanpa ego, tanpa gengsi, tanpa saling ninggalin.
+        </p>
+      </div>
+    </section>
+
+    <!-- HAL APA AJA YANG DIDAPET -->
+    <section class="max-w-4xl mx-auto px-6">
+
+      <div class="bg-white rounded-2xl shadow-lg p-8
+                  opacity-0 translate-y-10 transition-all duration-700 reveal-bottom">
+        <h2 class="text-2xl font-bold text-pink-500 text-center mb-12">
+          Hal Apa Aja yang Bakal Kamu Dapet<br>
+          Kalau Pacaran Sama Aku Lagi
+        </h2>
+
+        <!-- LIST -->
+        <div class="space-y-10">
+
+          <!-- POINT 1 -->
+          <div class="flex items-start gap-4">
+            <div class="text-3xl font-bold text-pink-400 w-10">1.</div>
+            <p>
+              Seseorang yang mau dengerin kamu tanpa nyela,  
+              bahkan di saat kamu capek dan pengen diem.
+            </p>
+          </div>
+
+          <!-- POINT 2 -->
+          <div class="flex items-start gap-4 justify-end text-right">
+            <p class="max-w-md">
+              Usaha kecil tapi konsisten,  
+              bukan cuma pas kangen, tapi juga pas lagi beda pendapat.
+            </p>
+            <div class="text-3xl font-bold text-pink-400 w-10">2.</div>
+          </div>
+
+          <!-- POINT 3 -->
+          <div class="flex items-start gap-4">
+            <div class="text-3xl font-bold text-pink-400 w-10">3.</div>
+            <p>
+              Tempat pulang yang tenang,  
+              bukan cuma buat ketawa, tapi juga buat capek dan nangis.
+            </p>
+          </div>
+
+          <!-- POINT 4 -->
+          <div class="flex items-start gap-4 justify-end text-right">
+            <p class="max-w-md">
+              Hubungan yang belajar dari kemarin,  
+              bukan mengulang kesalahan yang sama.
+            </p>
+            <div class="text-3xl font-bold text-pink-400 w-10">4.</div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="text-3xl font-bold text-pink-400 w-10">5.</div>
+            <p>
+              Masih banyak hal-hal yang tentunya ingin aku rayakan untuk kamu.
+            </p>
+          </div>
+
+          <div class="flex items-start gap-4 justify-end text-right">
+            <p class="max-w-md">
+              Tentunya dan pastinya aku akan selalu bantu kamu disaat kamu sedang mengalami kesulitan. Mau itu dari hal apapun di kehidupan sehari-hari, ataupun tugas kuliah kamu, atau kamu gamau?? pasti mau sih.
+            </p>
+            <div class="text-3xl font-bold text-pink-400 w-10">6.</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+<section class="max-w-6xl mx-auto px-6 mt-20 reveal-bottom opacity-0 translate-y-10 transition-all duration-700">
+    <section class="mt-20 max-w-3xl mx-auto px-6 opacity-0 translate-y-16 transition-all duration-300 reveal-bottom">
+            <h2 class="text-2xl font-bold text-pink-500 mb-4 text-center">Lihattt, Lucu kan Kitaaa</h2>
+        </section>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- CARD 1 -->
+    <div class="relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3]">
+      <img id="photo1"
+           src="assets/p2-1.jpeg"
+           class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700"
+           alt="">
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3]">
+      <img id="photo2"
+           src="assets/p2-2.jpeg"
+           class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700"
+           alt="">
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3]">
+      <img id="photo3"
+           src="assets/p2-3.jpeg"
+           class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700"
+           alt="">
+    </div>
+
+  </div>
+</section>
+
+
+
+    <!-- AJAKAN BALIKAN + BUTTON -->
+    <section class="max-w-3xl mx-auto px-6 text-center
+                    opacity-0 translate-y-10 transition-all duration-700 reveal-bottom">
+
+      <div class="bg-white rounded-2xl shadow-lg p-10 space-y-6">
+        <h2 class="text-2xl font-bold text-pink-500">
+          Jadi… boleh ya kita coba sekali lagi?
+        </h2>
+
+        <a 
+            id="waButton"
+            href="https://wa.me/6285213529540?text=Jawaban%20Ajakan%20Balikan%20Untuk%20Achmed%20=%20Mauuuu%20Bangetttt%20/%20Gamau."
+           target="_blank"
+           class="inline-block bg-pink-400 text-white px-8 py-4 rounded-full
+                  shadow-lg hover:bg-pink-500 transition font-semibold">
+          Jawab lewat WhatsApp 💬
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="i love u">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Made With Love</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pinklove: '#FFB9EC',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-pinklove text-gray-700 overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="w-full bg-white py-4 shadow-md fixed top-0 z-50">
+    <h1 class="text-center text-xl font-semibold text-pink-500 tracking-wide">
+      MadeWithLove.
+    </h1>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="pt-24">
+
+    <!-- CAROUSEL -->
+    <section class="w-full max-w-4xl mx-auto px-4">
+  <div class="relative overflow-hidden rounded-2xl shadow-lg">
+
+    <!-- IMAGE -->
+    <img id="carousel"
+         src="assets/carousel1.jpeg"
+         alt="Kenangan kita"
+         class="w-full h-[350px] object-cover transition-all duration-700">
+
+    <!-- BUTTON LEFT -->
+    <button id="prevBtn"
+      class="absolute top-1/2 left-4 -translate-y-1/2
+             bg-white/70 hover:bg-white
+             rounded-full p-3 shadow-lg transition">
+      ❮
+    </button>
+
+    <!-- BUTTON RIGHT -->
+    <button id="nextBtn"
+      class="absolute top-1/2 right-4 -translate-y-1/2
+             bg-white/70 hover:bg-white
+             rounded-full p-3 shadow-lg transition">
+      ❯
+    </button>
+
+  </div>
+</section>
+
+
+    <!-- DESKRIPSI -->
+    <section class="mt-20 max-w-3xl mx-auto px-6 opacity-0 translate-y-16 transition-all duration-700 reveal-bottom">
+      <div class="bg-white rounded-2xl p-8 shadow-lg">
+        <h2 class="text-2xl font-bold text-pink-500 mb-4 text-center">
+          Tentang Kita
+        </h2>
+        <p class="text-center leading-relaxed">
+          Hubungan ini bukan tentang seberapa lama kita bersama,  
+          tapi tentang bagaimana setiap momen kecil selalu terasa berarti.  
+          Dari tawa sederhana sampai diam yang nyaman, semuanya terasa utuh.
+        </p>
+      </div>
+    </section>
+
+    <!-- GALERI -->
+    <section class="mt-20 max-w-4xl mx-auto px-4">
+        <section class="mt-20 max-w-3xl mx-auto px-6 opacity-0 translate-y-16 transition-all duration-700 reveal-bottom">
+            <h2 class="text-2xl font-bold text-pink-500 mb-4 text-center">Beberapa Momen Kita</h2>
+        </section>
+
+  <div class="grid grid-cols-2 gap-6">
+
+    <!-- FOTO KIRI -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                opacity-0 translate-y-10 transition-all duration-700 reveal-left">
+      <img src="assets/foto1.jpeg"
+           alt="Kenangan 1"
+           class="w-full aspect-[4/3] object-cover">
+    </div>
+
+    <!-- FOTO KANAN -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                opacity-0 translate-x-10 transition-all duration-700 reveal-right">
+      <img src="assets/foto2.jpeg"
+           alt="Kenangan 2"
+           class="w-full aspect-[4/3] object-cover">
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                opacity-0 translate-y-10 transition-all duration-700 reveal-left">
+      <img src="assets/foto3.jpeg"
+           alt="Kenangan 3"
+           class="w-full aspect-[4/3] object-cover">
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                opacity-0 translate-x-10 transition-all duration-700 reveal-right">
+      <img src="assets/foto4.jpeg"
+           alt="Kenangan 4"
+           class="w-full aspect-[4/3] object-cover">
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                opacity-0 translate-y-10 transition-all duration-700 reveal-left">
+      <img src="assets/foto5.jpeg"
+           alt="Kenangan 5"
+           class="w-full aspect-[4/3] object-cover">
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                opacity-0 translate-x-10 transition-all duration-700 reveal-right">
+      <img src="assets/foto6.jpeg"
+           alt="Kenangan 6"
+           class="w-full aspect-[4/3] object-cover">
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                opacity-0 translate-y-10 transition-all duration-700 reveal-left">
+      <img src="assets/foto7.jpeg"
+           alt="Kenangan 7"
+           class="w-full aspect-[4/3] object-cover">
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                opacity-0 translate-x-10 transition-all duration-700 reveal-right">
+      <img src="assets/foto8.jpeg"
+           alt="Kenangan 8"
+           class="w-full aspect-[4/3] object-cover">
+    </div>
+
+  </div>
+</section>
+
+
+<section class="mt-20 max-w-3xl mx-auto px-4
+                opacity-0 translate-y-10 transition-all duration-700 reveal-bottom">
+
+  <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+    <video src="assets/vid1.mp4"
+           controls
+           class="w-full aspect-video object-cover"></video>
+
+    <div class="p-4 text-center">
+      <p class="text-gray-600 font-medium">
+        Video kecil yang selalu bikin senyum :)
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+
+    <!-- BUTTON NEXT -->
+    <section class="mt-20 mb-24 flex justify-center opacity-0 translate-y-10 transition-all duration-700 reveal-bottom">
+      <button
+        id="toSecondPage"
+         class="bg-white text-pink-500 px-8 py-4 rounded-full shadow-lg hover:scale-105 transition font-semibold">
+        Ke Halaman Berikutnya yukk →
+      </button>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
